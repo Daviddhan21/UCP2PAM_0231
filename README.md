@@ -31,3 +31,6 @@ Aplikasi Android berbasis **Kotlin**, **Jetpack Compose**, **Navigation Compose*
   13. `feat(katalog): implement KatalogViewModel for CRUDS and search`
   14. `feat(katalog): build KatalogListScreen, DetailScreen, and FormScreen`
   15. `feat(nav): wire Navigation Compose graph and MainActivity`
+
+## Setup & Run
+- Base URL Emulator: http://10.0.2.2:3000/api/v1/
